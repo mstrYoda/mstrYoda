@@ -48,9 +48,9 @@
 <h2 align="center"> ⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#12](https://github.com/joydle/agentjail/pull/12) in [joydle/agentjail](https://github.com/joydle/agentjail)
-2. 💪 Opened PR [#12](https://github.com/joydle/agentjail/pull/12) in [joydle/agentjail](https://github.com/joydle/agentjail)
-3. 🎉 Merged PR [#16](https://github.com/mstrYoda/codesaber/pull/16) in [mstrYoda/codesaber](https://github.com/mstrYoda/codesaber)
+1. 💪 Opened PR [#660](https://github.com/wrong-nebula/sculta/pull/660) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+2. 🎉 Merged PR [#12](https://github.com/joydle/agentjail/pull/12) in [joydle/agentjail](https://github.com/joydle/agentjail)
+3. 💪 Opened PR [#12](https://github.com/joydle/agentjail/pull/12) in [joydle/agentjail](https://github.com/joydle/agentjail)
 4. 💪 Opened PR [#16](https://github.com/mstrYoda/codesaber/pull/16) in [mstrYoda/codesaber](https://github.com/mstrYoda/codesaber)
 5. 🔒 Closed issue [#9](https://github.com/mstrYoda/codesaber/issues/9) in [mstrYoda/codesaber](https://github.com/mstrYoda/codesaber)
 <!--END_SECTION:activity-->
